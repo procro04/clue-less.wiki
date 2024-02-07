@@ -15,7 +15,7 @@
 - Squashing commits is most likely a good idea. This essentially takes all individual commits from the branch and creates a single commit and new message for the change. Maintains a clear and concise git history.
 
 ## Merging 
-- Before starting a merge/pull requst, be sure that your branch is rebased to the latest master.
+- Before starting a merge/pull request, be sure that your branch is rebased to the latest master.
 - Rebasing allows the repo to maintain a linear history and makes it easy to see when exactly a feature was implemented, and makes it easy to revert to a working commit if the latest feature is found to have a bug. 
 - There will most likely be times when several of us are working on different features and our branch may get out of sync with what is in master
 - Create a pull request for your branch so that the team can review and approve or make suggestions.
