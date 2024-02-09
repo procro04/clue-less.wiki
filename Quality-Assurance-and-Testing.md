@@ -13,3 +13,7 @@
 - Make test sets, that contains test cases
 - Black Box Testing - Focuses on designing test based upon the requirements for the item under test. 13F look into several black box techniques.
 - Depending on the level of test that is being done, the testing strategies will be different, at the unit level both black box and white box tests are used.
+
+## Links
+- https://learn.microsoft.com/en-us/dotnet/core/testing/  
+- https://testsigma.com/blog/regression-test-vs-unit-test/ 
