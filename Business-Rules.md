@@ -2,7 +2,7 @@
 
 **For a thorough guide to playing the board game in real life, [please visit this link](https://www.youtube.com/watch?v=Vib1LsK4Ln4)!**
 
-### RULES
+### Rules
 * The rooms are laid out in a 3x3 grid with a hallway separating each pair of adjacent rooms.
 * All characters are located in starter squares as indicated in the schematic in fig. 1. 
 * The first move for each player is to move their character to the adjacent hallway.
@@ -27,7 +27,7 @@
 * You may make an accusation at any time during your turn.
 * You don’t need to show weapons on the board, since they really don’t do anything (but this would be a nice feature). But you should show where each of the characters is located.
 
-### PLAYABILITY RULES/FUNCTIONAL REQUIREMENTS:
+### Playability Rules/Functional Requirements:
 * Each player should access the game from a separate computer or browser, with a graphical user interface.
 * The game rules are the same as in regular Clue except for the navigation (which is described above).
 * Each time the game state changes (a character is moved, a suggestion is made, a player disproves a suggestion, or a player is unable to disprove a suggestion) all players should be notified.
@@ -35,7 +35,7 @@
 * Consider using a text-based client for the minimal system, and a GUI version in the target.
 * Feel free to change any of the names of characters, rooms, or weapons, as well as graphics.
 
-## RULES FROM REAL-LIFE RULESET
+## Rules from Real Life Ruleset:
 * Each player will need to have cards dealt to them that are not included in the who dunnit randomizer result
 * Each player is assigned the character closest to them as their character
 * The turns proceed clockwise and the first player is randomly chosen
