@@ -8,7 +8,7 @@ To setup Clue-Less on your local machine, go to the main page of the Repository,
 
 ![image](https://github.com/procro04/clue-less/assets/35151483/4da8b43a-9c9d-44a8-8b46-d9abb8850888)
 
-- Double check that your top toolbar says <Multiple Startup Projects> and you see the word Start with a green arrow:
+- Double check that your top toolbar says Multiple Startup Projects and you see the word Start with a green arrow:
 ![image](https://github.com/procro04/clue-less/assets/35151483/a0eafb0a-5dac-45b0-a2b3-6d9845fe095c)
 
 You should now be able to startup and run Clue-Less!
