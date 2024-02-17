@@ -4,7 +4,7 @@ To setup Clue-Less on your local machine, go to the main page of the Repository,
 
 - Using your favorite GUI or CLI, clone the URL. Then, in Visual Studio, open the Clue_Less.sln
 - In the Solution Explorer on the right hand side of your screen, right click 'Solution Clue_Less', go to Configure Startup Projects...
-- Select 'Multiple Startup Projects'. For Clue-Less and Clue-Less-Server, select 'Start' under 'Action' and hit Apply, then OK.
+- In the modal that pops up, select 'Multiple Startup Projects'. For Clue-Less and Clue-Less-Server, select 'Start' under 'Action' and hit Apply, then OK.
 
 ![image](https://github.com/procro04/clue-less/assets/35151483/4da8b43a-9c9d-44a8-8b46-d9abb8850888)
 
