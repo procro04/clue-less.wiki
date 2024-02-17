@@ -1,6 +1,6 @@
 ## Please note that this is a living document and may be changed as the project progresses. ##
 
-# Client Responsibilities:
+### Client Responsibilities:
 * Display & handle login
 * Establish network connections
 * Display menu options
@@ -10,7 +10,7 @@
 * Draw updated game state (as players move, or are moved, to different board coordinates)
 * Contain & serve sprites & other graphics 
 
-# Server Responsibilities: #
+### Server Responsibilities: ###
 * Manage network traffic (GRPC layer; GRPC communicates through profobufs, which exist on both the client and server)
      * Global notifications (this will be done through a Notification Manager)
      * Over-network requests 
