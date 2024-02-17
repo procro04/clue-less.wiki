@@ -54,3 +54,7 @@
           * They are still required to be part of the game so they can show cards to disprove suggestions
      * If accusation is correct, reveal cards to everyone, you win, game over.
 * It is possible for everyone to make an incorrect accusation, and the game ends, and the murder got away.
+
+### Game Board Requirement:
+![image](https://github.com/procro04/clue-less/assets/35151483/ef0d6ee6-c946-4ba9-a094-4e66f54dcb3c)
+
