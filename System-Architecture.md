@@ -1,4 +1,4 @@
-##Please note that this is a living document and may be changed as the project progresses. ##
+## Please note that this is a living document and may be changed as the project progresses. ##
 
 # Client Responsibilities:
 * Display & handle login
