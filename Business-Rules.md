@@ -1,5 +1,7 @@
 ## Team Project Provided Guidelines 
 
+**For a thorough guide to playing the board game in real life, [please visit this link](https://www.youtube.com/watch?v=Vib1LsK4Ln4)!**
+
 ### RULES
 * The rooms are laid out in a 3x3 grid with a hallway separating each pair of adjacent rooms.
 * All characters are located in starter squares as indicated in the schematic in fig. 1. 
