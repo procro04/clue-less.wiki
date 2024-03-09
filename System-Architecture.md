@@ -4,7 +4,7 @@
 * Display & handle login (GRPC layer for the client & Menu Manager)
 * Establish network connections (GRPC layer for the client)
 * Display menu options (Menu Manager)
-* Display game board, tokens & interactables
+* Display game board, tokens & interactables (Token Manager)
 * Display “detective sheet” clue tracker (if able, defaulted to cards player was dealt from the start; Menu Manager)
 * Display player action notifications to players as necessary (Will go thru Notif Manager on the sever and  display in the Menu on the client)
 * Draw updated game state (as players move, or are moved, to different board coordinates) (Token Manager)
@@ -12,8 +12,8 @@
 
 ### Server Responsibilities: ###
 * Manage network traffic (GRPC layer; GRPC communicates through profobufs, which exist on both the client and server)
-     * Over-network requests 
-* Manage player actions (Validation Manager)
+     * Over-network requests (gRPC Service)
+* Validate player actions (Validation Manager; Will work in conjunction with the Board Manager)
      * What actions can the player take?
      * Validate players are taking appropriate/allowed actions
      * A validator will be needed for guessing/accusing
