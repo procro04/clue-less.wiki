@@ -12,7 +12,6 @@
 
 ### Server Responsibilities: ###
 * Manage network traffic (GRPC layer; GRPC communicates through profobufs, which exist on both the client and server)
-     * Global notifications (this will be done through a Notification Manager)
      * Over-network requests 
 * Manage player actions (Validation Manager)
      * What actions can the player take?
@@ -24,3 +23,5 @@
      * Will need a randomizer to deal cards not in the whodunnit randomized selection
      * Will need to track the location of characters & weapons on the board for validation
      * Will need a turn tracker and to prohibit players whose turn it is not to take actions.
+* Manage notifications (Notification Manager)
+     * Manages global notifications 
