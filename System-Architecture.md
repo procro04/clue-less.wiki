@@ -1,14 +1,14 @@
 **Please note that this is a living document and may be changed as the project progresses.**
 
 ### Client Responsibilities:
-* Display & handle login
-* Establish network connections
-* Display menu options
+* Display & handle login (GRPC layer for the client & Menu Manager)
+* Establish network connections (GRPC layer for the client)
+* Display menu options (Menu Manager)
 * Display game board, tokens & interactables
-* Display “detective sheet” clue tracker (if able, defaulted to cards player was dealt from the start)
-* Display player action notifications to players as necessary
-* Draw updated game state (as players move, or are moved, to different board coordinates)
-* Contain & serve sprites & other graphics 
+* Display “detective sheet” clue tracker (if able, defaulted to cards player was dealt from the start; Menu Manager)
+* Display player action notifications to players as necessary (Will go thru Notif Manager on the sever and  display in the Menu on the client)
+* Draw updated game state (as players move, or are moved, to different board coordinates) (Token Manager)
+* Contain & serve sprites & other graphics (Content)
 
 ### Server Responsibilities: ###
 * Manage network traffic (GRPC layer; GRPC communicates through profobufs, which exist on both the client and server)
