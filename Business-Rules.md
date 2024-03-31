@@ -49,6 +49,7 @@ _(Menu mgr for offering suggestion/accusation options; Board mgr & validation mg
 * The moved persons/weapons MUST stay in the room after the suggestion and will not be moved back to where they originally were. They will stay there until a new suggestion is made and one or more players/weapons will be moved on a new suggestion _(Board mgr; Validation mgr)_
 * There is no limit to the number of players or weapons in a single room _(Board mgr; Token mgr)_
 * Players making an accusation should be shown the “whodunnit” solution secretly; Each person can only make ONE accusation per game. _(Menu mgr; Validation mgr; Board mgr)_
+     * When making an accusation, you must be in A room but you do not have to be in THE room you are going to name.
      * If they are wrong, gameplay continues. 
           * The accuser’s turn is skipped for the remainder of the game
           * They are still required to be part of the game so they can show cards to disprove suggestions
