@@ -13,6 +13,7 @@
 - Note that movement is also displayed in the console (as you can see by the NPCs having been sent to their home squares). This way you can also verify the expected behavior of movement rules. For example, the final two messages of Professor Plum and Miss Scarlet going into the Study is Prof Plum suggesting Miss Scarlet and her being auto-moved into the room (as expected with suggestions):
 ![image](https://github.com/procro04/clue-less/assets/35151483/8aa1c9d6-0449-482b-ab12-4bf29a6c34d8)
 - The player IDs are assigned based on the order of whoever chooses a character first (in IRL rules it's randomized but no one will know the difference so I didn't put in the effort :P
+**- You can ignore the Restart Server button for now if the game ends - that shows so you can restart the game over again while on the Remote machine to reset the server back to "new" state - I don't have that completely figured out yet, but when testing locally it is not necessary. You can just stop debugging and start over.**
 
 ## Testing on the Remote server
 Coming soon - still working out a couple kinks that don't require you guys to have to constantly be restarting the server and stuff :P 
