@@ -10,7 +10,9 @@
 - Enter a username, hit the Enter key, select your character, and then click `Start Game`. If you want to play as multiple players at once, DO NOT click `Start Game` until you have entered a username & selected a character on all instances.
 - The solution to the game, and the cards in everyone's hands are currently being printed to the console, as shown below. This way you can verify expected behavior. 
 ![image](https://github.com/procro04/clue-less/assets/35151483/d9e58c7b-a322-4ee9-bbc8-2084becba234)
-- Note that movement is also displayed in the console (as you can see by the NPCs having been sent to their home squares). This way you can also verify the expected behavior of movement rules.
-- The player IDs are assigned based on the order of whoever chooses a character first (in IRL rules it's randomized but no one will know the difference so I didn't put in the effort :P)
+- Note that movement is also displayed in the console (as you can see by the NPCs having been sent to their home squares). This way you can also verify the expected behavior of movement rules. For example, the final two messages of Professor Plum and Miss Scarlet going into the Study is Prof Plum suggesting Miss Scarlet and her being auto-moved into the room (as expected with suggestions):
+![image](https://github.com/procro04/clue-less/assets/35151483/8aa1c9d6-0449-482b-ab12-4bf29a6c34d8)
+- The player IDs are assigned based on the order of whoever chooses a character first (in IRL rules it's randomized but no one will know the difference so I didn't put in the effort :P
 
 ## Testing on the Remote server
+Coming soon - still working out a couple kinks that don't require you guys to have to constantly be restarting the server and stuff :P 
