@@ -19,4 +19,13 @@
 - **You can ignore the Restart Server button for now if the game ends - that shows so you can restart the game over again while on the Remote machine to reset the server back to "new" state - I don't have that completely figured out yet, but when testing locally it is not necessary. You can just stop debugging and start over.**
 
 ## Testing on the Remote server
-Coming soon - still working out a couple kinks that don't require you guys to have to constantly be restarting the server and stuff :P 
+- At this time I am keeping the remote server off most of the time, simply to not incur costs and such. If you'd like to test the remote server, let me know and I'll go turn it on.
+- Log into the RDP with the login info I've given you. The server will automatically boot when you sign into the RDP.
+- From your regular desktop, navigate to YourFolder/Clue-Less/bin/Release/net6.0 and find the Clue-Less.exe file much as you did for local debugging (do make sure you're in the RELEASE folder for this one)
+![image](https://github.com/procro04/clue-less/assets/35151483/09342436-78a0-4d9b-b41b-e9718fc9c065)
+- Play the game as you normally would. 
+- The console on the RDP is where the solutions and everything else as shown in the Debug console above are output for the remote server
+![image](https://github.com/procro04/clue-less/assets/35151483/8315cd29-3747-44a1-bcd5-5bb94614f536)
+- If you want to short circuit the game, do the Accusation in the Solution output and then use the `Reset Server` button to kill the server.
+![image](https://github.com/procro04/clue-less/assets/35151483/afb31143-a1d1-497d-89da-dde725ef3ac7)
+- It will take a couple minutes for it to restart. The client will also close when you hit that button. You'll know it's ready for a new game when the console re-opens on the RDP. 
