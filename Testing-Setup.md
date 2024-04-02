@@ -6,6 +6,7 @@
 
 - Your first instance of the game will be when you click the "Play" button.
 - If you want to start multiple clients (so you are "multiple players"), navigate to YourFolder/Clue-Less/bin/Debug/net6.0 and find the Clue-Less.exe file
+
 ![image](https://github.com/procro04/clue-less/assets/35151483/af4c052a-9654-40f8-9f47-5485a74e1c2b)
 - Enter a username, hit the Enter key, select your character, and then click `Start Game`. If you want to play as multiple players at once, DO NOT click `Start Game` until you have entered a username & selected a character on all instances.
 - The solution to the game, and the cards in everyone's hands are currently being printed to the console, as shown below. This way you can verify expected behavior. 
